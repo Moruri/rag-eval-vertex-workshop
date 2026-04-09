@@ -1,0 +1,8 @@
+google-cloud-aiplatform[evaluation]==1.71.1
+vertexai==1.71.1
+pandas==2.2.3
+numpy==1.26.4
+matplotlib==3.9.2
+ipython==8.27.0
+jupyter==1.1.1
+datasets==3.0.1
