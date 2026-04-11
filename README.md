@@ -54,7 +54,7 @@ rag-eval-vertex-workshop/
 ### Step 1 — Clone and install
 
 ```bash
-git clone <this-repo-url> rag-eval-vertex-workshop
+git clone https://github.com/Moruri/rag-eval-vertex-workshop.git
 cd rag-eval-vertex-workshop
 python -m venv .venv
 source .venv/bin/activate          # on Windows: .venv\Scripts\activate
