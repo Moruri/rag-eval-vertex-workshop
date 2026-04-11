@@ -1,7 +1,6 @@
 # Evaluating RAG Systems with Vertex AI — Workshop
 
-A production-ready, workshop-friendly conversion of the Google Codelab
-[Evaluate RAG systems with Vertex AI](https://codelabs.developers.google.com/codelabs/production-ready-ai-with-gc/6-ai-evaluation/evaluate-rag-systems-with-vertex-ai).
+A production-ready, workshop
 
 This repo splits the original single-script codelab into three focused Jupyter
 notebooks plus a helpers module, so participants can follow along step-by-step
